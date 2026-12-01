@@ -60,7 +60,7 @@ jobs:
 
       - name: Pack site as CAR
         id: car
-        run: node scripts/build_car.mjs public dist/site.car dist/root.cid
+        run: node scripts/build-car.mjs public dist/site.car dist/root.cid
 
       - name: Pin CAR to Filebase and Run Retention
         env:

@@ -1,5 +1,5 @@
 """
-Locks the CAR build contract implemented by scripts/build_car.mjs.
+Locks the CAR build contract implemented by scripts/build-car.mjs.
 
 Contracts covered:
 - A site directory becomes a single CAR plus a root CID file.
@@ -18,7 +18,7 @@ from pathlib import Path
 import pytest
 
 ROOT = Path(__file__).resolve().parents[1]
-BUILD_CAR = ROOT / "scripts" / "build_car.mjs"
+BUILD_CAR = ROOT / "scripts" / "build-car.mjs"
 
 pytestmark = pytest.mark.skipif(
     shutil.which("node") is None or not (ROOT / "node_modules").is_dir(),

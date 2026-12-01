@@ -2,7 +2,7 @@
 /**
  * 把静态站点目录打包成 IPFS CAR，并输出 root CID。
  *
- * 用法：node scripts/build_car.mjs <source-dir> <car-path> <cid-path>
+ * 用法：node scripts/build-car.mjs <source-dir> <car-path> <cid-path>
  *
  * 合同（由 tests/test_build_car.py 锁定）：
  *   - root 是 dag-pb 目录节点，站点根目录即 DAG 根
@@ -63,7 +63,7 @@ function walk(rootDir) {
 
 function parseArgs(argv) {
   if (argv.length !== 3) {
-    fail('Usage: build_car.mjs <source-dir> <car-path> <cid-path>')
+    fail('Usage: build-car.mjs <source-dir> <car-path> <cid-path>')
   }
   const [sourceDir, carPath, cidPath] = argv
   if (!fs.existsSync(sourceDir) || !fs.statSync(sourceDir).isDirectory()) {

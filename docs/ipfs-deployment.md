@@ -73,7 +73,7 @@ ipfs.io 与 dweb.link 已于 2026 年 9 月日落，不再接受程序化流量�
 
 ## CAR 打包工具链
 
-`scripts/build_car.mjs` 把 Hugo 的 `public/` 打成单文件 CAR 并算出 root CID。依赖锁定在仓库根 `package.json` / `package-lock.json`，CI 用 Node 18 + `npm ci --omit=dev` 安装：
+`scripts/build-car.mjs` 把 Hugo 的 `public/` 打成单文件 CAR 并算出 root CID。依赖锁定在仓库根 `package.json` / `package-lock.json`，CI 用 Node 18 + `npm ci --omit=dev` 安装：
 
 ```text
 @ipld/car@5.4.7
@@ -122,7 +122,7 @@ GitHub Pages 备用站 workflow：
 发布脚本：
 
 ```text
-scripts/build_car.mjs          # Hugo 输出 → CAR + root CID
+scripts/build-car.mjs          # Hugo 输出 → CAR + root CID
 scripts/filebase_pin_car.py
 scripts/filebase_update_ipns.py
 scripts/foureverland_client.py

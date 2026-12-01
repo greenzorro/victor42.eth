@@ -87,7 +87,7 @@ victor42.eth/
 - `scripts/`: 项目脚本
 - `scripts/generate_tags_report.py`: tags 统计报告生成脚本
 - `package.json` / `package-lock.json`: CAR 打包的 Node 依赖与锁文件，`node_modules/` 不入库
-- `tests/`: pytest 用例，覆盖 `scripts/indexnow_check.py` 与 `scripts/build_car.mjs` 的行为合同
+- `tests/`: pytest 用例，覆盖 `scripts/indexnow_check.py` 与 `scripts/build-car.mjs` 的行为合同
 
 **模板**:
 - `layouts/partials/head/head.html`: 页面 head、SEO和hreflang

@@ -8,7 +8,7 @@
     "node": ">=18"
   },
   "scripts": {
-    "build:car": "node scripts/build_car.mjs"
+    "build:car": "node scripts/build-car.mjs"
   },
   "dependencies": {
     "@ipld/car": "5.4.7",
