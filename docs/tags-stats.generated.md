@@ -4,10 +4,10 @@
 
 ## Summary
 
-- Articles scanned: 536
-- Articles with tags: 536
+- Articles scanned: 538
+- Articles with tags: 538
 - Unique tags: 336
-- Total tag assignments: 2054
+- Total tag assignments: 2062
 - Average tags per article: 3.83
 - Glossary tags (CN): 238
 - Glossary tags (EN): 116
@@ -20,12 +20,12 @@
 
 | Articles per tag | Unique tag count |
 | --- | --- |
-| 1 | 141 |
+| 1 | 140 |
 | 2 | 59 |
 | 3 | 29 |
-| 4-5 | 28 |
-| 6-10 | 34 |
-| 11-20 | 20 |
+| 4-5 | 29 |
+| 6-10 | 32 |
+| 11-20 | 22 |
 | 21-50 | 20 |
 | 51-100 | 4 |
 | 101+ | 1 |
@@ -36,7 +36,7 @@
 | --- | --- |
 | 2 | 117 |
 | 3 | 140 |
-| 4 | 127 |
+| 4 | 129 |
 | 5 | 73 |
 | 6 | 37 |
 | 7 | 31 |
@@ -49,7 +49,7 @@
 | `教程` | 119 | 设计译文-Design: 96, 折腾与思考-Geek: 23 |
 | `UI` | 83 | 设计译文-Design: 75, 折腾与思考-Geek: 8 |
 | `UX` | 62 | 设计译文-Design: 53, 折腾与思考-Geek: 8, 苟且与远方-Life: 1 |
-| `AI` | 55 | 折腾与思考-Geek: 42, 苟且与远方-Life: 6, 神经病-Humor: 4, 梦境与幻想-Dream: 3 |
+| `AI` | 57 | 折腾与思考-Geek: 42, 苟且与远方-Life: 8, 神经病-Humor: 4, 梦境与幻想-Dream: 3 |
 | `设计师` | 51 | 折腾与思考-Geek: 36, 神经病-Humor: 14, 苟且与远方-Life: 1 |
 | `美食` | 46 | 苟且与远方-Life: 31, 神经病-Humor: 14, 梦境与幻想-Dream: 1 |
 | `科技` | 44 | 折腾与思考-Geek: 36, 神经病-Humor: 5, 梦境与幻想-Dream: 1, 苟且与远方-Life: 1 |
@@ -70,7 +70,7 @@
 | `Science` | 26 | 折腾与思考-Geek: 26 |
 | `Technology` | 25 | 折腾与思考-Geek: 24, 苟且与远方-Life: 1 |
 | `Education` | 24 | 折腾与思考-Geek: 18, 苟且与远方-Life: 6 |
-| `社会` | 22 | 折腾与思考-Geek: 10, 苟且与远方-Life: 10, 梦境与幻想-Dream: 2 |
+| `社会` | 23 | 苟且与远方-Life: 11, 折腾与思考-Geek: 10, 梦境与幻想-Dream: 2 |
 | `移动端` | 19 | 设计译文-Design: 18, 折腾与思考-Geek: 1 |
 | `育儿` | 18 | 苟且与远方-Life: 15, 神经病-Humor: 2, 折腾与思考-Geek: 1 |
 | `趋势` | 18 | 设计译文-Design: 18 |
@@ -91,10 +91,10 @@
 | `Product` | 12 | 折腾与思考-Geek: 12 |
 | `Career` | 12 | 折腾与思考-Geek: 10, 苟且与远方-Life: 2 |
 | `Travel` | 12 | 苟且与远方-Life: 11, 折腾与思考-Geek: 1 |
+| `Essay` | 11 | 折腾与思考-Geek: 8, 苟且与远方-Life: 3 |
+| `Society` | 11 | 折腾与思考-Geek: 7, 苟且与远方-Life: 3, 梦境与幻想-Dream: 1 |
 | `科学` | 10 | 折腾与思考-Geek: 9, 苟且与远方-Life: 1 |
 | `大学` | 10 | 苟且与远方-Life: 6, 神经病-Humor: 3, 梦境与幻想-Dream: 1 |
-| `Essay` | 10 | 折腾与思考-Geek: 8, 苟且与远方-Life: 2 |
-| `Society` | 10 | 折腾与思考-Geek: 7, 苟且与远方-Life: 2, 梦境与幻想-Dream: 1 |
 | `动画` | 9 | 设计译文-Design: 8, 折腾与思考-Geek: 1 |
 
 ## Single-use Tags
@@ -133,7 +133,6 @@
 | `Future of Humanity` | `content/post-en/梦境与幻想/42秒.md` | 42 Seconds |
 | `Gaming` | `content/post-en/苟且与远方/魔兽世界的陈年往事.md` | Old Tales from World of Warcraft |
 | `Horror` | `content/post-en/梦境与幻想/降福灵童.md` | The Blessed Child |
-| `Human Nature` | `content/post-en/梦境与幻想/降福灵童.md` | The Blessed Child |
 | `Humor` | `content/post-en/苟且与远方/地下车库道闸的拉锯战.md` | The Tug-of-War at the Garage Gate |
 | `Inner Mongolia` | `content/post-en/苟且与远方/蒙西宁夏国庆小众自驾6天5夜.md` | A 6-Day Off-the-Beaten-Path Road Trip in West Inner Mongolia and North Ningxia |
 | `Japan` | `content/post-en/折腾与思考/日本姓氏里的田中、松下真的是就地瞎编起的吗？.md` | Were Japanese Surnames Really Made Up on the Spot |
