@@ -15,7 +15,7 @@ menu:
 
 ---
 
-**Victor**，职业是UI/UX设计师，现居杭州。至于42，是个神奇数字小尾巴，科幻迷会懂。
+**Victor**，职业曾经是UI/UX设计师，现居杭州。至于42，是个神奇数字小尾巴，科幻迷会懂。
 
 社交媒体：[公众号](/wechat-official-account/) | [X](https://x.com/victor_cheng_42) | [知乎](https://www.zhihu.com/people/victor_42) | [Medium](https://medium.com/@victor_42) | [马蜂窝](https://www.mafengwo.cn/u/47038662.html) | [Github](https://github.com/greenzorro) | [邮件](mailto:hi@victor42.work)
 
